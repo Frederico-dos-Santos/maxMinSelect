@@ -1,6 +1,6 @@
 # Algoritmo MaxMin Select
 
-Este projeto implementa a seleção simultânea do menor e do maior elemento de uma sequência usando a técnica **divisão e conquista.
+Este projeto implementa a seleção simultânea do menor e do maior elemento de uma sequência usando a técnica **divisão e conquista**.
 A função é recursiva: divide o intervalo em duas metades, obtém (`min`, `max`) de cada metade e combina os resultados com duas comparações por combinação.
 
 ## Lógica da implementação 
